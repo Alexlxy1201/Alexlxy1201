@@ -30,6 +30,7 @@ I build complete, testable systems across AI applications, web platforms, data r
 - [China AI Sentiment Analysis](https://github.com/Alexlxy1201/China-AI-sentiment-analysis) — NLP labeling, classical ML, RoBERTa experiments, and visual analysis
 - [World Cup Strategy Backtests](https://github.com/Alexlxy1201/world-cup-strategy-backtests) — leakage-aware walk-forward evaluation and calibration
 - [NusaMart MongoDB Platform](https://github.com/Alexlxy1201/nusamart-mongodb-platform) — ingestion, schema design, indexes, and analytical queries
+- [TradeCore MQL5 Indicators](https://github.com/Alexlxy1201/mql5-tradecore-indicators) — price-action detection, structural filters, scoring, and multi-timeframe resonance
 
 ## Engineering Principles
 
@@ -44,7 +45,7 @@ Understand the problem → design the system → implement the core path
 
 ## Technology
 
-`Python` · `TypeScript` · `JavaScript` · `PHP` · `React` · `Next.js` · `NestJS` · `Laravel` · `PostgreSQL` · `MongoDB` · `Supabase` · `Prisma` · `Docker` · `ROS 2` · `Webots` · `OpenCV` · `PyTorch`
+`Python` · `TypeScript` · `JavaScript` · `PHP` · `MQL5` · `React` · `Next.js` · `NestJS` · `Laravel` · `PostgreSQL` · `MongoDB` · `Supabase` · `Prisma` · `Docker` · `ROS 2` · `Webots` · `OpenCV` · `PyTorch`
 
 ## Current Focus
 
