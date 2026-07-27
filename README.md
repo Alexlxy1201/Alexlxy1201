@@ -17,6 +17,7 @@ I build complete, testable systems across AI applications, web platforms, data r
 
 | Project | What it demonstrates | Main stack |
 | --- | --- | --- |
+| [X9 AI Creator & Lead Operations](https://github.com/Alexlxy1201/x9x9-ai-system-showcase) | End-to-end product for discovery, AI-assisted qualification, human review, assignment, outreach, and relationship operations; public showcase with private source | AI workflows, system design, operations platform, analytics |
 | [CUTMR Store](https://github.com/Alexlxy1201/cutmr-store) | Multi-client commerce platform with customer, admin, API, database, deployment, and end-to-end validation | TypeScript, NestJS, Next.js, Prisma, PostgreSQL, Flutter |
 | [Autonomous Mobile Manipulator](https://github.com/Alexlxy1201/autonomous-mobile-manipulator) | Competition robot from perception and path planning to manipulation, simulation, and engineering documentation | Python, Webots, OpenCV, YOLO, A*, PID, IK |
 | [QuestAI](https://github.com/Alexlxy1201/QuestAI) | Multimodal learning assistant for image/PDF solving, OCR, essay evaluation, and DOCX export | Laravel, PHP, OpenAI-compatible API, OCR |
